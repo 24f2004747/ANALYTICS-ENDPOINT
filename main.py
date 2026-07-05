@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from typing import List
 
 API_KEY = "ak_7z1ilshk2bbmyk7x6ssvtiuo"
-EMAIL = "YOUR_LOGGED_IN_EMAIL"  # Replace with your exam email
+EMAIL = "24f2004747@ds.study.iitm.ac.in"  # Replace with your exam email
 
 app = FastAPI()
 
